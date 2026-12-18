@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { ArrowUp, ArrowUpRight, Atom, BrainCircuit, Coffee, Container, Database, GraduationCap, Heart, Mail, MapPin, PanelTop, Phone, Server, Smartphone, Terminal, Zap, Plus, X } from "lucide-react";
+import { ArrowUp, ArrowUpRight, Atom, BrainCircuit, Coffee, Container, Database, GraduationCap, Mail, MapPin, PanelTop, Phone, Server, Smartphone, Terminal, Zap, Plus, X } from "lucide-react";
 import { experience, profile, questions } from "./content";
 import Hero from "./hero";
 import SelectedWork from "./selected-work";
@@ -167,7 +167,7 @@ function Footer() {
           <div><a href="#hero" className="footer-wordmark">Abhishek <span>Singh</span></a><p>Full stack · AI · Microservices</p></div>
           <a href="#hero" className="square-button" aria-label="Back to top"><ArrowUp size={23} aria-hidden="true" /></a>
         </div>
-        <div className="footer-bottom"><SocialLinks includeWhatsApp /><p>© 2026 {profile.name}</p><p>Made with <Heart size={13} aria-label="love" /> in India</p></div>
+        <div className="footer-bottom"><SocialLinks includeWhatsApp /><p>© 2026 {profile.name}</p><p>Based in Patna, India</p></div>
       </div>
     </footer>
   );
