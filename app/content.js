@@ -89,7 +89,7 @@ export const workflows = [
 ];
 
 export const experience = [
-  { location: "Patna, Bihar", dates: "April 2023 – Present", current: true, title: profile.employer, role: "Full Stack Software Engineer", engagement: "Full-time", points: ["Build and operate software across education, healthcare, admissions and small-business workflows.", "Ship backend services and role-based web and mobile interfaces."], stack: ["Spring Boot", "React", "Angular", "React Native", "Docker"] },
+  { location: "Patna, Bihar", dates: "May 2023 – Present", current: true, title: profile.employer, role: "Full Stack Software Engineer", engagement: "Full-time", points: ["Build and operate software across education, healthcare, admissions and small-business workflows.", "Ship backend services and role-based web and mobile interfaces."], stack: ["Spring Boot", "React", "Angular", "React Native", "Docker"] },
   { location: "Danapur, Patna", current: true, title: "ToonsCode", role: "Software Trainer", engagement: "Part-time freelance", points: ["Teach programming and full-stack development through hands-on exercises, debugging, and guided projects."], stack: ["Java", "Python", "C / C++", "Full-stack development"], href: profile.toonscode },
   { location: "Remote", current: true, title: profile.aiCompany, role: "AI Trainer", engagement: "Part-time freelance", points: ["Evaluate and refine coding solutions and AI reasoning tasks across backend and full-stack domains."], stack: ["AI training", "Code evaluation", "Software engineering"], href: "https://invisibletech.ai/" },
 ];
