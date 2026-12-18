@@ -1,47 +1,21 @@
-# Abhishek Kumar Singh — Java Backend / Full Stack Engineer Portfolio
+﻿# Abhishek Kumar Singh · Portfolio
 
-Live portfolio for Abhishek Kumar Singh, focused on Java backend and Java full-stack engineering roles.
+Single-page portfolio for Abhishek Kumar Singh, a full-time full stack engineer at Chapterfeed and a part-time freelance software and AI trainer. Built with Next.js, React, Tailwind CSS, Lucide and Framer Motion.
 
-## Positioning
+## Run locally
 
-- 3+ years of hands-on software engineering experience
-- Java 17, Spring Boot, Spring Security, REST APIs and microservices
-- React, Angular, Next.js, React Native/Expo and TypeScript
-- MongoDB, MySQL, Redis and WebSockets/STOMP
-- JUnit, Mockito, pytest and Playwright
-- Docker, Linux/Ubuntu and Nginx deployment workflows
-- MS in Artificial Intelligence and Cybersecurity at IIT Patna
+Use Node.js 24 and npm.
 
-## Current Product Work
-
-The portfolio intentionally presents only the five current professional/product projects:
-
-1. VP Dental Hospital
-2. TrulyMentor Academy
-3. InAppCode
-4. SmartRaseed
-5. College Bazaar — in development
-
-Experimental, assignment and learning repositories are intentionally excluded from the professional project section.
-
-## Portfolio Stack
-
-- Static HTML
-- Custom CSS
-- Vanilla JavaScript
-- GitHub Pages deployment
-
-## Files
-
-```text
-portfolio/
-  index.html
-  style.css
-  script.js
-  data.js
-  per.jpg
+```sh
+npm ci
+npm run dev
 ```
 
-## Content Policy
+Open http://localhost:3000. For a static production export, run `npm run build`. The export is written to `out/`.
 
-Portfolio claims should stay consistent with the current master resumes and current repository evidence. Avoid unsupported user counts, performance percentages, uptime claims or production-infrastructure claims that cannot be clearly demonstrated.
+## Project content and deployment
+
+- Edit profile details, project descriptions, links, experience and FAQ in `app/content.js`.
+- The product mockups and walkthroughs use illustrative data. Public product links open the real sites or app listings.
+- The résumé opens in the portfolio and can be printed or saved as a PDF through the browser.
+- The GitHub Pages workflow builds the export using the site’s configured base path and uploads `out/`.
